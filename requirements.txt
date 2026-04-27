@@ -5,7 +5,7 @@ jsonschema>=4.0.0
 
 # Development dependencies
 pytest>=7.0.0
-pytest-cov>=4.0.0
+pytest-cov>=7.1.0
 black>=23.0.0
 flake8>=6.0.0
 flake8-docstrings>=1.7.0
