@@ -14,4 +14,4 @@ mypy>=1.0.0
 isort>=5.12.0
 bandit>=1.7.5
 pydocstyle>=6.3.0
-pre-commit>=3.0.0
+pre-commit>=4.3.0
